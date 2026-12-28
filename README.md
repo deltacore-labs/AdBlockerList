@@ -25,12 +25,12 @@ https://cdn.jsdelivr.net/gh/deltacore-labs/AdBlockerList@main/blocklist.txt
 
 | Quelle | Einträge |
 |---|---|
-| HaGeZi Multi PRO Blocklist | 239343 |
+| HaGeZi Multi PRO Blocklist | 240229 |
 | Manuell ergänzt | 181 |
 | Erweiterte Subdomain-Liste | 104220 |
-| **Gesamt** | **335339** |
+| **Gesamt** | **336344** |
 
-Letzte Aktualisierung: 2026-12-27
+Letzte Aktualisierung: 2026-12-28
 
 ### Manuell ergänzte Kategorien (`manual_additions.txt`)
 
